@@ -29,7 +29,7 @@ Peças que necessitam de adaptação são encaminhadas opcionalmente para a **Co
 
 ## 3. Esquema Relacional
 
-* **Link público:** *[Aguardando link público — Guilherme]*
+* **Link público:** https://app.brmodeloweb.com/publicview/6b0f802ea372ee41cec495ce
 
 ![Esquema Relacional LocaTraje](diagramas/relacional.png)
 
