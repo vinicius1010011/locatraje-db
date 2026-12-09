@@ -69,6 +69,6 @@ CREATE TABLE Pagamento (
     valor            NUMERIC(10, 2) NOT NULL,
     data_pagamento   TIMESTAMP,
     forma_pagamento  VARCHAR(50),
-    status_pagamento INTEGER,
-    juros            DOUBLE PRECISION
+    status_pagamento BOOLEAN,
+    juros            NUMERIC(10, 2)
 );
