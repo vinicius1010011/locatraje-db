@@ -13,9 +13,9 @@ WITH novo_pedido AS (
 ),
 itens_inseridos AS (
     INSERT INTO Item_pedido (id_produto, id_lavanderia, id_pedido, quantidade, medida, valor_unitario)
-    SELECT 1, NULL, id_pedido, 1, 1.80, 380.00 FROM novo_pedido
+    SELECT 1, NULL::INTEGER, id_pedido, 1, 1.80, 380.00 FROM novo_pedido
     UNION ALL
-    SELECT 22, NULL, id_pedido, 1, 0.00, 45.00 FROM novo_pedido
+    SELECT 22, NULL::INTEGER, id_pedido, 1, 0.00, 45.00 FROM novo_pedido
     RETURNING id_pedido, quantidade, valor_unitario
 )
 INSERT INTO Pagamento (id_pedido, valor, data_pagamento, forma_pagamento, status_pagamento, juros)
